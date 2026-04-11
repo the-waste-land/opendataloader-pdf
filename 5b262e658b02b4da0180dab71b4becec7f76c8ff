@@ -1,0 +1,27 @@
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/ImagesUtils.java
+  8bae4aaf2ecdaa62 18-23,39,43-44,46,50,53-54,109,114,119,122,125,135-178,180-219,221-224,231-357
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/ImagesUtilsTest.java
+  8bae4aaf2ecdaa62 18-20,71,75,80-98
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/DocumentProcessor.java
+  8bae4aaf2ecdaa62 332-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.10",
+  "base_commit_sha": "5b262e658b02b4da0180dab71b4becec7f76c8ff",
+  "prompts": {
+    "8bae4aaf2ecdaa62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d7554-09da-7bd3-a350-23b6313c9072",
+        "model": "gpt-5.4"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 291,
+      "total_deletions": 35,
+      "accepted_lines": 266,
+      "overriden_lines": 1
+    }
+  }
+}
