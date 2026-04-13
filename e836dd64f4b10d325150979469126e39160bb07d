@@ -1,0 +1,48 @@
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/DocumentProcessor.java
+  6749b079e7c4bca2 19,57-58,362-390
+java/opendataloader-pdf-cli/src/main/java/org/opendataloader/pdf/cli/CLIOptions.java
+  6749b079e7c4bca2 143-161,210-215,301,548-595
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/DifyOcrClient.java
+  6749b079e7c4bca2 1-206
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ocr/DifyOcrClientTest.java
+  6749b079e7c4bca2 1-169
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ocr/OcrResultManifestTest.java
+  6749b079e7c4bca2 1-115
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/api/Config.java
+  6749b079e7c4bca2 87-94,876-927
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/OcrResultManifest.java
+  6749b079e7c4bca2 1-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.12",
+  "base_commit_sha": "e836dd64f4b10d325150979469126e39160bb07d",
+  "prompts": {
+    "6749b079e7c4bca2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "506c0353-71e7-4075-9ff1-8be591ca38ce",
+        "model": "claude-opus-4.6"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 813,
+      "total_deletions": 10,
+      "accepted_lines": 803,
+      "overriden_lines": 0
+    },
+    "74c3d46958bf2729": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "603ef136-43e7-4aa1-8bad-b222a90598bd",
+        "model": "unknown"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 409,
+      "total_deletions": 0,
+      "accepted_lines": 409,
+      "overriden_lines": 0
+    }
+  }
+}
