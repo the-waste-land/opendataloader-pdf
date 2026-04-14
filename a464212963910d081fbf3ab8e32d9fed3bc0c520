@@ -1,0 +1,37 @@
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/DifyOcrClient.java
+  bac25f76e0efec29 19,43-44,84-86,90-95,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.0",
+  "base_commit_sha": "a464212963910d081fbf3ab8e32d9fed3bc0c520",
+  "prompts": {
+    "74c3d46958bf2729": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "603ef136-43e7-4aa1-8bad-b222a90598bd",
+        "model": "unknown"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 409,
+      "overriden_lines": 0
+    },
+    "bac25f76e0efec29": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a2bd68f-6925-44fd-8210-395487d7eb38",
+        "model": "claude-opus-4.6"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 9,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/3207a73a9a0b48a09e6f96ce9a8d1f2f0b48f292dbbb22a7050d85d8cb2b0263"
+    }
+  }
+}
