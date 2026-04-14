@@ -1,0 +1,622 @@
+scripts/test-python.sh
+  eb225e5949cf250f 1-18
+docs/hybrid/research/comparison-summary.md
+  eb225e5949cf250f 1-73
+java/.run/OpenDataLoaderCli.run.xml
+  eb225e5949cf250f 1-14
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HybridClient.java
+  eb225e5949cf250f 1-328
+content/docs/_generated/node-convert-options.mdx
+  eb225e5949cf250f 1-37
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/TriageProcessorTest.java
+  eb225e5949cf250f 1-396
+examples/python/batch/batch_processing.py
+  eb225e5949cf250f 1-119
+docs/hybrid/research/opendataloader-sample-response.json
+  eb225e5949cf250f 1-370
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/TextNodeStatistics.java
+  eb225e5949cf250f 1-47
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/SemanticTextNodeSerializer.java
+  eb225e5949cf250f 1-40
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/HealthCheckTest.java
+  eb225e5949cf250f 1-177
+content/docs/tagged-pdf-rag.mdx
+  eb225e5949cf250f 1-229
+CONTRIBUTING.md
+  eb225e5949cf250f 1-138
+java/opendataloader-pdf-core/src/test/resources/generate-cid-test-pdf.py
+  eb225e5949cf250f 1-336
+node/opendataloader-pdf/src/index.ts
+  eb225e5949cf250f 1-163
+README.md
+  eb225e5949cf250f 1-591
+content/docs/ai-safety.mdx
+  eb225e5949cf250f 1-122
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/markdown/MarkdownHTMLGenerator.java
+  eb225e5949cf250f 1-93
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/markdown/MarkdownGeneratorTest.java
+  eb225e5949cf250f 1-108
+LICENSE_TEMPLATE/license.txt
+  eb225e5949cf250f 1-13
+.github/ISSUE_TEMPLATE/config.yml
+  eb225e5949cf250f 1
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/ListItemSerializer.java
+  eb225e5949cf250f 1-54
+content/docs/license.mdx
+  eb225e5949cf250f 1-59
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/api/Config.java
+  eb225e5949cf250f 1-948
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/SanitizationRule.java
+  eb225e5949cf250f 1-21
+options.json
+  eb225e5949cf250f 1-212
+samples/json/lorem.json
+  eb225e5949cf250f 1-29
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/ClusterTableProcessor.java
+  eb225e5949cf250f 1-106
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/TableCellSerializer.java
+  eb225e5949cf250f 1-52
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/containers/StaticLayoutContainersTest.java
+  eb225e5949cf250f 1-122
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/SpecialTableProcessor.java
+  eb225e5949cf250f 1-96
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/ParagraphSerializer.java
+  eb225e5949cf250f 1-40
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/TaggedDocumentProcessor.java
+  eb225e5949cf250f 1-422
+content/docs/tagged-pdf-collaboration.mdx
+  eb225e5949cf250f 1-70
+examples/python/rag/requirements.txt
+  eb225e5949cf250f 1-3
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/ListProcessor.java
+  eb225e5949cf250f 1-543
+content/docs/quick-start-python.mdx
+  eb225e5949cf250f 1-94
+.github/workflows/release.yml
+  eb225e5949cf250f 1-139
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/readingorder/XYCutPlusPlusSorter.java
+  eb225e5949cf250f 1-651
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/DoclingSchemaTransformerTest.java
+  eb225e5949cf250f 1-768
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/TextNodeStatisticsConfig.java
+  eb225e5949cf250f 1-20
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/json/serializers/LineArtSerializerTest.java
+  eb225e5949cf250f 1-66
+content/docs/tagged-pdf.mdx
+  eb225e5949cf250f 1-82
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/DifyOcrClient.java
+  eb225e5949cf250f 1-210
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/Base64ImageUtils.java
+  eb225e5949cf250f 1-86
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HancomClient.java
+  eb225e5949cf250f 1-305
+content/docs/json-schema.mdx
+  eb225e5949cf250f 1-129
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/api/FilterConfigTest.java
+  eb225e5949cf250f 1-20
+python/opendataloader-pdf-mcp/tests/conftest.py
+  eb225e5949cf250f 1-17
+python/opendataloader-pdf/pyproject.toml
+  eb225e5949cf250f 1-75
+scripts/experiments/docling_subprocess_bench.py
+  eb225e5949cf250f 1-331
+node/opendataloader-pdf/test/convert-options.test.ts
+  eb225e5949cf250f 1-227
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/TextNodeUtils.java
+  eb225e5949cf250f 1-55
+content/docs/development-workflow.mdx
+  eb225e5949cf250f 1-193
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/DoclingSchemaTransformer.java
+  eb225e5949cf250f 1-595
+scripts/generate-options.mjs
+  eb225e5949cf250f 1-547
+docs/hybrid/experiments/chunking_strategy/conclusion.json
+  eb225e5949cf250f 1-32
+docs/hybrid/experiments/triage/triage-experiments.md
+  eb225e5949cf250f 1-349
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/HeaderFooterProcessorTest.java
+  eb225e5949cf250f 1-201
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/entities/PictureDescriptionE2ETest.java
+  eb225e5949cf250f 1-317
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/TextLineProcessor.java
+  eb225e5949cf250f 1-150
+python/opendataloader-pdf/tests/test_hybrid_server.py
+  eb225e5949cf250f 1-91
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/TableBorderProcessorTest.java
+  eb225e5949cf250f 1-389
+docs/hybrid/research/docling-sample-response-lorem.json
+  eb225e5949cf250f 1
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ImageDirIntegrationTest.java
+  eb225e5949cf250f 1-160
+docs/hybrid/research/iobject-structure.md
+  eb225e5949cf250f 1-105
+python/opendataloader-pdf/src/opendataloader_pdf/wrapper.py
+  eb225e5949cf250f 1-117
+node/opendataloader-pdf/test/convert.integration.test.ts
+  eb225e5949cf250f 1-43
+.github/ISSUE_TEMPLATE/question.md
+  eb225e5949cf250f 1-15
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/EmbedImagesIntegrationTest.java
+  eb225e5949cf250f 1-217
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/TriageLoggerTest.java
+  eb225e5949cf250f 1-257
+THIRD_PARTY/licenses/BSD-2-Clause.txt
+  eb225e5949cf250f 1-22
+java/opendataloader-pdf-cli/src/test/java/org/opendataloader/pdf/cli/CLIMainTest.java
+  eb225e5949cf250f 1-111
+content/docs/quick-start-nodejs.mdx
+  eb225e5949cf250f 1-72
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/BulletedParagraphUtils.java
+  eb225e5949cf250f 1-160
+scripts/build-node.sh
+  eb225e5949cf250f 1-24
+content/docs/_generated/python-convert-options.mdx
+  eb225e5949cf250f 1-38
+CODE_OF_CONDUCT.md
+  eb225e5949cf250f 1-129
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/pdf/PDFWriter.java
+  eb225e5949cf250f 1-319
+.gitattributes
+  eb225e5949cf250f 1-16
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/HancomSchemaTransformerTest.java
+  eb225e5949cf250f 1-567
+python/opendataloader-pdf-mcp/README.md
+  eb225e5949cf250f 1-114
+SUPPORT.md
+  eb225e5949cf250f 1-32
+docs/hybrid/experiments/chunking_strategy/docling_page_range_benchmark.py
+  eb225e5949cf250f 1-291
+docs/hybrid/research/docling-sample-response.json
+  eb225e5949cf250f 1
+examples/python/batch/README.md
+  eb225e5949cf250f 1-45
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/api/FilterConfig.java
+  eb225e5949cf250f 1-205
+content/docs/hybrid-mode.mdx
+  eb225e5949cf250f 1-339
+python/opendataloader-pdf/src/opendataloader_pdf/__main__.py
+  eb225e5949cf250f 1-5
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/json/serializers/ImageSerializerTest.java
+  eb225e5949cf250f 1-145
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/text/TextGenerator.java
+  eb225e5949cf250f 1-249
+scripts/build-java.sh
+  eb225e5949cf250f 1-18
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/markdown/MarkdownGeneratorFactory.java
+  eb225e5949cf250f 1-31
+python/opendataloader-pdf/.gitignore
+  eb225e5949cf250f 1-13
+docs/hybrid/research/opendataloader-sample-response.md
+  eb225e5949cf250f 1-16
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/StrikethroughProcessor.java
+  eb225e5949cf250f 1-171
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ocr/OcrResultManifestTest.java
+  eb225e5949cf250f 1-115
+java/opendataloader-pdf-cli/src/main/java/org/opendataloader/pdf/cli/CLIOptions.java
+  eb225e5949cf250f 1-698
+content/docs/accessibility-glossary.mdx
+  eb225e5949cf250f 1-246
+docs/hybrid/hybrid-mode-tasks.md
+  eb225e5949cf250f 1-1265
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/ModeWeightStatistics.java
+  eb225e5949cf250f 1-75
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/Issue336IntegrationTest.java
+  eb225e5949cf250f 1-263
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/ImageFormatSupportTest.java
+  eb225e5949cf250f 1-128
+content/docs/benchmark/meta.json
+  eb225e5949cf250f 1-5
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/html/HtmlGeneratorFactory.java
+  eb225e5949cf250f 1-39
+build-scripts/fetch_shaded_jar.py
+  eb225e5949cf250f 1-80
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/regression/ToUnicodeRegressionTest.java
+  eb225e5949cf250f 1-80
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/JsonWriter.java
+  eb225e5949cf250f 1-89
+python/opendataloader-pdf/tests/test_convert_integration.py
+  eb225e5949cf250f 1-16
+docs/hybrid/hybrid-mode-design.md
+  eb225e5949cf250f 1-121
+python/opendataloader-pdf-mcp/pyproject.toml
+  eb225e5949cf250f 1-21
+java/opendataloader-pdf-cli/src/main/java/org/opendataloader/pdf/cli/CLIMain.java
+  eb225e5949cf250f 1-205
+scripts/test-java.sh
+  eb225e5949cf250f 1-18
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/HeadingProcessorTest.java
+  eb225e5949cf250f 1-74
+content/docs/faq.mdx
+  eb225e5949cf250f 1-379
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/ModeWeightStatisticsTest.java
+  eb225e5949cf250f 1-55
+.editorconfig
+  eb225e5949cf250f 1-12
+content/docs/benchmark/teds.mdx
+  eb225e5949cf250f 1-56
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/ObjectMapperHolder.java
+  eb225e5949cf250f 1-100
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/HeadingSerializer.java
+  eb225e5949cf250f 1-50
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/OcrPageProcessor.java
+  eb225e5949cf250f 1-249
+content/docs/quick-start-java.mdx
+  eb225e5949cf250f 1-96
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/markdown/MarkdownSyntax.java
+  eb225e5949cf250f 1-50
+java/opendataloader-pdf-cli/src/test/java/org/opendataloader/pdf/cli/CLIOptionsTest.java
+  eb225e5949cf250f 1-467
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/TriageProcessorIntegrationTest.java
+  eb225e5949cf250f 1-234
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/ContentFilterProcessor.java
+  eb225e5949cf250f 1-156
+package.json
+  eb225e5949cf250f 1-14
+build-scripts/set_version.py
+  eb225e5949cf250f 1-45
+THIRD_PARTY/licenses/MPL-2.0.txt
+  eb225e5949cf250f 1-408
+node/opendataloader-pdf/test/run.integration.test.ts
+  eb225e5949cf250f 1-67
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/ContentSanitizer.java
+  eb225e5949cf250f 1-322
+.github/SECURITY.md
+  eb225e5949cf250f 1-24
+node/opendataloader-pdf/.prettierrc.json
+  eb225e5949cf250f 1-7
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/ImagesUtils.java
+  eb225e5949cf250f 1-405
+content/docs/whats-new-v2.mdx
+  eb225e5949cf250f 1-64
+content/docs/meta.json
+  eb225e5949cf250f 1-39
+docs/hybrid/experiments/speed/baseline_results.json
+  eb225e5949cf250f 1-1221
+docs/hybrid/experiments/speed/subprocess_results.json
+  eb225e5949cf250f 1-1426
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/HeaderFooterSerializer.java
+  eb225e5949cf250f 1-57
+python/opendataloader-pdf/src/opendataloader_pdf/hybrid_server.py
+  eb225e5949cf250f 1-619
+python/opendataloader-pdf/tests/conftest.py
+  eb225e5949cf250f 1-23
+python/opendataloader-pdf/tests/test_cli_options.py
+  eb225e5949cf250f 1-142
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HybridConfig.java
+  eb225e5949cf250f 1-200
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/DoubleSerializer.java
+  eb225e5949cf250f 1-58
+node/opendataloader-pdf/.gitignore
+  eb225e5949cf250f 1-38
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/DoclingFastServerClientTest.java
+  eb225e5949cf250f 1-234
+content/docs/benchmark/nid.mdx
+  eb225e5949cf250f 1-51
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/CaptionSerializer.java
+  eb225e5949cf250f 1-51
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/entities/SemanticFormula.java
+  eb225e5949cf250f 1-52
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/TextProcessorTest.java
+  eb225e5949cf250f 1-239
+content/docs/accessibility-compliance.mdx
+  eb225e5949cf250f 1-115
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/PictureSerializer.java
+  eb225e5949cf250f 1-71
+java/opendataloader-pdf-cli/pom.xml
+  eb225e5949cf250f 1-137
+.github/CODEOWNERS
+  eb225e5949cf250f 1-5
+.github/PULL_REQUEST_TEMPLATE.md
+  eb225e5949cf250f 1-19
+scripts/utils.mjs
+  eb225e5949cf250f 1-48
+scripts/build-python.sh
+  eb225e5949cf250f 1-29
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/LevelProcessorTest.java
+  eb225e5949cf250f 1-159
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/TextChunkSerializer.java
+  eb225e5949cf250f 1-40
+content/docs/contributing.mdx
+  eb225e5949cf250f 1-12
+python/opendataloader-pdf/tests/test_hybrid_server_nonblocking.py
+  eb225e5949cf250f 1-139
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HancomSchemaTransformer.java
+  eb225e5949cf250f 1-532
+java/pom.xml
+  eb225e5949cf250f 1-242
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/StrikethroughProcessorTest.java
+  eb225e5949cf250f 1-228
+node/opendataloader-pdf/eslint.config.js
+  eb225e5949cf250f 1-32
+.github/ISSUE_TEMPLATE/feature_request.md
+  eb225e5949cf250f 1-21
+scripts/test-node.sh
+  eb225e5949cf250f 1-21
+java/opendataloader-pdf-core/pom.xml
+  eb225e5949cf250f 1-220
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/HeaderFooterProcessor.java
+  eb225e5949cf250f 1-365
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/CidFontDetectionTest.java
+  eb225e5949cf250f 1-165
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/levels/ListLevelInfo.java
+  eb225e5949cf250f 1-50
+LICENSE
+  eb225e5949cf250f 1-202
+docs/hybrid/research/documents-with-tables.txt
+  eb225e5949cf250f 1-42
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/TableStructureNormalizer.java
+  eb225e5949cf250f 1-507
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/ImagesUtilsTest.java
+  eb225e5949cf250f 1-117
+THIRD_PARTY/licenses/CDDL-1.1.txt
+  eb225e5949cf250f 1-352
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/CaptionProcessorTest.java
+  eb225e5949cf250f 1-50
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/readingorder/XYCutPlusPlusSorterTest.java
+  eb225e5949cf250f 1-914
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/FormulaSerializer.java
+  eb225e5949cf250f 1-54
+scripts/bench.sh
+  eb225e5949cf250f 1-85
+content/docs/benchmark/mhs.mdx
+  eb225e5949cf250f 1-56
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/SpecialTableProcessorTest.java
+  eb225e5949cf250f 1-52
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/TextLineSerializer.java
+  eb225e5949cf250f 1-40
+THIRD_PARTY/licenses/Blue-Oak-1.0.0.txt
+  eb225e5949cf250f 1-56
+THIRD_PARTY/THIRD_PARTY_NOTICES.md
+  eb225e5949cf250f 1-198
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/HybridDocumentProcessorTest.java
+  eb225e5949cf250f 1-461
+node/opendataloader-pdf/tsup.config.ts
+  eb225e5949cf250f 1-12
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/entities/SemanticPicture.java
+  eb225e5949cf250f 1-120
+"THIRD_PARTY/licenses/Plexus Classworlds License.txt"
+  eb225e5949cf250f 1-37
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/GeneratorUtils.java
+  eb225e5949cf250f 1-53
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/ocr/OcrResultManifest.java
+  eb225e5949cf250f 1-147
+THIRD_PARTY/THIRD_PARTY_LICENSES.md
+  eb225e5949cf250f 1-323
+examples/python/rag/langchain_example.py
+  eb225e5949cf250f 1-79
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/TableSerializer.java
+  eb225e5949cf250f 1-65
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/HeadingProcessor.java
+  eb225e5949cf250f 1-244
+content/docs/benchmark/speed.mdx
+  eb225e5949cf250f 1-53
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ocr/DifyOcrClientTest.java
+  eb225e5949cf250f 1-169
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/TriageProcessor.java
+  eb225e5949cf250f 1-1132
+python/opendataloader-pdf/src/opendataloader_pdf/convert_generated.py
+  eb225e5949cf250f 1-142
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/api/OpenDataLoaderPDF.java
+  eb225e5949cf250f 1-52
+docs/hybrid/docling-speed-optimization-plan.md
+  eb225e5949cf250f 1-301
+python/opendataloader-pdf/src/opendataloader_pdf/cli_options_generated.py
+  eb225e5949cf250f 1-263
+node/opendataloader-pdf/package.json
+  eb225e5949cf250f 1-85
+.gitignore
+  eb225e5949cf250f 1-78
+docs/hybrid/experiments/chunking_strategy/docling_benchmark_report.json
+  eb225e5949cf250f 1-816
+content/docs/reading-order.mdx
+  eb225e5949cf250f 1-134
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HybridClientFactory.java
+  eb225e5949cf250f 1-180
+docs/superpowers/plans/2026-03-16-cid-font-detection.md
+  eb225e5949cf250f 1-630
+node/opendataloader-pdf/vitest.config.ts
+  eb225e5949cf250f 1-8
+python/opendataloader-pdf-mcp/src/opendataloader_pdf_mcp/__init__.py
+  eb225e5949cf250f 1
+THIRD_PARTY/licenses/ISC.txt
+  eb225e5949cf250f 1-16
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/levels/TextBulletParagraphLevelInfo.java
+  eb225e5949cf250f 1-50
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/AbstractTableProcessor.java
+  eb225e5949cf250f 1-132
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/OutputType.java
+  eb225e5949cf250f 1-9
+python/opendataloader-pdf/tests/test_hybrid_server_partial_success.py
+  eb225e5949cf250f 1-175
+scripts/experiments/docling_fastapi_bench.py
+  eb225e5949cf250f 1-289
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/levels/LineArtBulletParagraphLevelInfo.java
+  eb225e5949cf250f 1-44
+THIRD_PARTY/licenses/BSD-3-Clause.txt
+  eb225e5949cf250f 1-30
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/ocr/OcrPageProcessorTest.java
+  eb225e5949cf250f 1-165
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/Base64ImageUtilsTest.java
+  eb225e5949cf250f 1-128
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/entities/SemanticPictureTest.java
+  eb225e5949cf250f 1-227
+scripts/experiments/docling_speed_report.py
+  eb225e5949cf250f 1-211
+docs/hybrid/experiments/speed/fastapi_results.json
+  eb225e5949cf250f 1-1226
+python/opendataloader-pdf/src/opendataloader_pdf/__init__.py
+  eb225e5949cf250f 1-3
+scripts/run-cli.sh
+  eb225e5949cf250f 1-58
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/ContentSanitizerTest.java
+  eb225e5949cf250f 1-114
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/TextProcessor.java
+  eb225e5949cf250f 1-161
+content/docs/upcoming-roadmap.mdx
+  eb225e5949cf250f 1-34
+content/docs/cli-options-reference.mdx
+  eb225e5949cf250f 1-79
+examples/python/batch/requirements.txt
+  eb225e5949cf250f 1-2
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/JsonName.java
+  eb225e5949cf250f 1-68
+examples/python/rag/basic_chunking.py
+  eb225e5949cf250f 1-227
+THIRD_PARTY/licenses/LICENSE-JJ2000.txt
+  eb225e5949cf250f 1-28
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/ListProcessorTest.java
+  eb225e5949cf250f 1-149
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/TextLineProcessorTest.java
+  eb225e5949cf250f 1-154
+python/opendataloader-pdf/src/opendataloader_pdf/runner.py
+  eb225e5949cf250f 1-71
+python/opendataloader-pdf-mcp/tests/test_convert_pdf.py
+  eb225e5949cf250f 1-95
+.github/workflows/test-benchmark.yml
+  eb225e5949cf250f 1-175
+.github/workflows/sync-docs.yml
+  eb225e5949cf250f 1-42
+content/docs/index.mdx
+  eb225e5949cf250f 1-81
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/html/HtmlSyntax.java
+  eb225e5949cf250f 1-74
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/ListSerializer.java
+  eb225e5949cf250f 1-54
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/ParagraphProcessor.java
+  eb225e5949cf250f 1-542
+docs/superpowers/specs/2026-03-16-cid-font-detection-design.md
+  eb225e5949cf250f 1-151
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/HancomClientTest.java
+  eb225e5949cf250f 1-255
+scripts/experiments/docling_baseline_bench.py
+  eb225e5949cf250f 1-158
+CLAUDE.md
+  eb225e5949cf250f 1-23
+schema.json
+  eb225e5949cf250f 1-357
+THIRD_PARTY/licenses/MIT.txt
+  eb225e5949cf250f 1-21
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/HybridSchemaTransformer.java
+  eb225e5949cf250f 1-70
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/DoclingFastServerClient.java
+  eb225e5949cf250f 1-311
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/SerializerUtil.java
+  eb225e5949cf250f 1-58
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/HybridDocumentProcessor.java
+  eb225e5949cf250f 1-630
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/PageSeparatorIntegrationTest.java
+  eb225e5949cf250f 1-241
+NOTICE
+  eb225e5949cf250f 1-38
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/LineChunkSerializer.java
+  eb225e5949cf250f 1-39
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/levels/LevelInfo.java
+  eb225e5949cf250f 1-107
+THIRD_PARTY/licenses/PSF-2.0.txt
+  eb225e5949cf250f 1-46
+content/docs/benchmark/index.mdx
+  eb225e5949cf250f 1-55
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/api/ConfigTest.java
+  eb225e5949cf250f 1-338
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/html/HtmlGenerator.java
+  eb225e5949cf250f 1-495
+scripts/generate-schema.mjs
+  eb225e5949cf250f 1-263
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/DocumentProcessor.java
+  eb225e5949cf250f 1-685
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/utils/levels/TableLevelInfo.java
+  eb225e5949cf250f 1-29
+node/opendataloader-pdf/src/cli.ts
+  eb225e5949cf250f 1-78
+python/opendataloader-pdf/hatch_build.py
+  eb225e5949cf250f 1-63
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/ParagraphProcessorTest.java
+  eb225e5949cf250f 1-46
+scripts/build-all.sh
+  eb225e5949cf250f 1-81
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/markdown/MarkdownTableTest.java
+  eb225e5949cf250f 1-277
+THIRD_PARTY/licenses/EPL-2.0.txt
+  eb225e5949cf250f 1-267
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/HiddenTextProcessor.java
+  eb225e5949cf250f 1-65
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/hybrid/TriageLogger.java
+  eb225e5949cf250f 1-225
+CHANGELOG.md
+  eb225e5949cf250f 1-5
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/pdf/PDFLayer.java
+  eb225e5949cf250f 1-36
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/processors/ContentFilterProcessorTest.java
+  eb225e5949cf250f 1-113
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/CaptionProcessor.java
+  eb225e5949cf250f 1-151
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/IntegrationTest.java
+  eb225e5949cf250f 1-84
+content/docs/community.mdx
+  eb225e5949cf250f 1-7
+docs/hybrid/experiments/speed/speed-experiment-2026-01-03.md
+  eb225e5949cf250f 1-65
+java/opendataloader-pdf-cli/src/test/java/org/opendataloader/pdf/cli/CLIOptionsContentSafetyTest.java
+  eb225e5949cf250f 1-102
+THIRD_PARTY/licenses/EDL-1.0.txt
+  eb225e5949cf250f 1-31
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/TableBorderProcessor.java
+  eb225e5949cf250f 1-279
+.github/ISSUE_TEMPLATE/bug_report.md
+  eb225e5949cf250f 1-33
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/utils/TextNodeStatisticsTest.java
+  eb225e5949cf250f 1-82
+node/opendataloader-pdf/tsconfig.json
+  eb225e5949cf250f 1-14
+python/opendataloader-pdf-mcp/src/opendataloader_pdf_mcp/server.py
+  eb225e5949cf250f 1-180
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/PagesOptionIntegrationTest.java
+  eb225e5949cf250f 1-344
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/TableRowSerializer.java
+  eb225e5949cf250f 1-51
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/json/serializers/ImageSerializer.java
+  eb225e5949cf250f 1-59
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/LevelProcessor.java
+  eb225e5949cf250f 1-148
+content/docs/rag-integration.mdx
+  eb225e5949cf250f 1-427
+docs/hybrid/research/docling-openapi.json
+  eb225e5949cf250f 1
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/markdown/MarkdownGenerator.java
+  eb225e5949cf250f 1-388
+THIRD_PARTY/licenses/EPL-1.0.txt
+  eb225e5949cf250f 1-211
+java/checkstyle.xml
+  eb225e5949cf250f 1-13
+java/opendataloader-pdf-core/src/test/java/org/opendataloader/pdf/hybrid/HybridClientFactoryTest.java
+  eb225e5949cf250f 1-187
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/containers/StaticLayoutContainers.java
+  eb225e5949cf250f 1-159
+examples/python/rag/README.md
+  eb225e5949cf250f 1-95
+node/opendataloader-pdf/scripts/setup.cjs
+  eb225e5949cf250f 1-62
+python/opendataloader-pdf/tests/test_hybrid_server_unicode.py
+  eb225e5949cf250f 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.0",
+  "base_commit_sha": "55219d2f26c67c552c1c62a3d6a69c239b138740",
+  "prompts": {
+    "eb225e5949cf250f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2029fe-492a-43d9-b6fc-45dda40bc691",
+        "model": "claude-opus-4.6"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 52699,
+      "total_deletions": 0,
+      "accepted_lines": 52462,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/a2f37d1c0b086e7b76a1ca645f0833779d3f176656333cacb9a44d945349227a"
+    }
+  }
+}
