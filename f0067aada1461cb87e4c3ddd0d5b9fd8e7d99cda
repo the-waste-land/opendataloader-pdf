@@ -1,0 +1,57 @@
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/processors/DocumentProcessor.java
+  47c2c1a16bbfe526 86,88-93,447-466
+java/opendataloader-pdf-cli/src/main/java/org/opendataloader/pdf/cli/CLIOptions.java
+  47c2c1a16bbfe526 162-164,219,598-608
+java/opendataloader-pdf-cli/src/main/java/org/opendataloader/pdf/cli/CLIMain.java
+  47c2c1a16bbfe526 155,157-158,177,185,189-190
+java/opendataloader-pdf-core/src/main/java/org/opendataloader/pdf/api/Config.java
+  47c2c1a16bbfe526 95-97,931-938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.0",
+  "base_commit_sha": "f0067aada1461cb87e4c3ddd0d5b9fd8e7d99cda",
+  "prompts": {
+    "47c2c1a16bbfe526": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a6629f3-aef5-4a18-99f2-0af11f13f020",
+        "model": "claude-opus-4.6"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 61,
+      "total_deletions": 11,
+      "accepted_lines": 61,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/e6206c1cbec379e88de0a155321e73e9ac3158a7e0ca152734b3a446e341812f"
+    },
+    "74c3d46958bf2729": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "603ef136-43e7-4aa1-8bad-b222a90598bd",
+        "model": "unknown"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 409,
+      "overriden_lines": 0
+    },
+    "cd36f0e25e3db520": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d8739-68fd-7bf0-b0f2-b8689f99bb3a",
+        "model": "gpt-5.4"
+      },
+      "human_author": "liweixin",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/ba810fbfbec0773aa3e6dfd5702d0855334102ddf626abe29fa8c6c98a9a481e"
+    }
+  }
+}
